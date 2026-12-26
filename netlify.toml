@@ -1,0 +1,13 @@
+[build]
+  command = "node node_modules/vite/bin/vite.js build"
+  publish = "dist"
+
+[build.environment]
+  # VITE_* variables are intentionally embedded in the frontend bundle.
+  # They are public-facing config, not secrets.
+  SECRETS_SCAN_ENABLED = "false"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

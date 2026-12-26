@@ -32,8 +32,8 @@ After the first deploy, go to your Pages project → **Settings → Environment 
 
 | Variable | Value |
 |---|---|
-| `VITE_SUPABASE_URL` | `https://mglulklxhadpyfxcjywj.supabase.co` |
-| `VITE_SUPABASE_ANON_KEY` | your publishable key from Supabase |
+| `VITE_SUPABASE_URL` | your Supabase Project URL |
+| `VITE_SUPABASE_ANON_KEY` | your publishable key |
 | `VITE_DEBUG` | `false` |
 
 Then click **Save and deploy** to rebuild with the variables applied.
